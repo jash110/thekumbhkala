@@ -7,6 +7,7 @@ import { CartProvider } from "./components/CartContext";
 import { SITE_URL, pageMetadata } from "./lib/seo";
 import InstagramPopup from "./components/InstagramPopup";
 import { Analytics } from "@vercel/analytics/next";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 
 const playfairDisplay = Playfair_Display({
@@ -63,6 +64,7 @@ export default function RootLayout({
           </CartProvider>
         </NavBrandProvider>
         <Analytics />
+        <GoogleAnalytics gaId="G-26X6JSLQT7" />
       </body>
     </html>
   );
