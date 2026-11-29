@@ -19,7 +19,7 @@ export const metadata = pageMetadata({
 
 export default function KitsPage() {
   return (
-    <div>
+    <main>
       <FadeIn>
         <div style={{ position: "relative", width: "100%", maxWidth: "1100px", margin: "0 auto", aspectRatio: "3 / 2" }}>
           <Image
@@ -186,6 +186,6 @@ export default function KitsPage() {
           .kits-grid { grid-template-columns: 1fr 1fr; }
         }
       `}</style>
-    </div>
+    </main>
   );
 }
