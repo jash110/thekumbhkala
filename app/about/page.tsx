@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   description:
     "The story behind Kumbhkala: a Nashik-rooted brand preserving the rituals and memories of the Simhastha Kumbh Mela in keepsake kits made to be carried home.",
   path: "/about",
-  image: "/about/ramkund-steps.jpg",
+  image: "/about/otuside-trimbak.jpeg",
 });
 
 export default function AboutPage() {

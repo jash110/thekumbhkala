@@ -33,6 +33,7 @@ export function buildOrderMessage(params: {
   total: number;
   name: string;
   phone: string;
+  address: string;
   city?: string;
   notes?: string;
 }): string {
@@ -53,6 +54,7 @@ export function buildOrderMessage(params: {
     "*Customer Details:*",
     `Name: ${params.name.trim()}`,
     `Phone: ${params.phone.trim()}`,
+    `Address: ${params.address.trim()}`,
     `City: ${params.city?.trim() || "Not provided"}`,
     `Notes: ${params.notes?.trim() || "None"}`,
     "",

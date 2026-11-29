@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 
 export const LANDSCAPE_IMAGES = [
-  { src: "/products/sangam-kit-closed.png", alt: "Sangam Kit, closed box" },
-  { src: "/products/sangam-kit-inside.png", alt: "Sangam Kit, inside the box" },
+  { src: "/home/sangam-hamper-1.jpeg", alt: "Sangam Hamper" },
+  { src: "/home/sangam-hamper-2.jpeg", alt: "Sangam Hamper, contents" },
 ];
 export const PORTRAIT_IMAGES = [
   { src: "/products/sangam-kit-closed-portrait.png", alt: "Sangam Kit, closed box" },

@@ -2,7 +2,7 @@
 
 import { whatsappUrl } from "../lib/whatsapp";
 
-const MESSAGE = "Hi Kumbhkala, I'm interested in bulk/corporate gifting for 15+ hampers.";
+const MESSAGE = "Hi Kumbhkala, I'm interested in bulk/corporate gifting for 50+ hampers.";
 
 export default function BulkGiftingCard() {
   return (
@@ -16,7 +16,7 @@ export default function BulkGiftingCard() {
     >
       <h2 style={{ fontSize: "clamp(1.4rem, 2vw, 1.7rem)", marginBottom: "0.6rem" }}>Corporate &amp; Bulk Gifting</h2>
       <p style={{ fontSize: "1rem", lineHeight: 1.65, color: "var(--color-muted)", marginBottom: "1.25rem", maxWidth: "62ch" }}>
-        Looking for Kumbh gifting hampers for your company or event (15+)? We can add your company&apos;s logo to the packaging using
+        Looking for Kumbh gifting hampers for your company or event (50+)? We can add your company&apos;s logo to the packaging using
         custom sleeves. If you&apos;d like to provide your own branding elements, we&apos;re happy to explore
         integrating them too.
       </p>

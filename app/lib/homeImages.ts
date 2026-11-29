@@ -28,9 +28,9 @@ export const homeImages: Record<string, HomeImageSlot> = {
     sizes: "(min-width: 1000px) 48vw, 100vw",
   },
   aboutTwo: {
-    label: "[Photo: young woman seated on the Ramkund steps at dawn]",
+    label: "[Photo: founder outside Trimbakeshwar temple holding a Kumbhkala hamper]",
     aspect: "4 / 5",
-    src: "/about/ramkund-steps.jpg",
+    src: "/about/otuside-trimbak.jpeg",
     objectPosition: "50% 55%",
     sizes: "(min-width: 1000px) 48vw, 100vw",
   },

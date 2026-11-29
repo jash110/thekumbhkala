@@ -38,11 +38,12 @@ export default function CartDrawer({ open, onClose }: CartDrawerProps) {
   const { items, cartTotal, updateQuantity, removeItem, clearCart } = useCart();
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
+  const [address, setAddress] = useState("");
   const [city, setCity] = useState("");
   const [notes, setNotes] = useState("");
 
   const isEmpty = items.length === 0;
-  const canSubmit = !isEmpty && name.trim() !== "" && phone.trim() !== "";
+  const canSubmit = !isEmpty && name.trim() !== "" && phone.trim() !== "" && address.trim() !== "";
 
   const flow = useWhatsAppFlow();
 
@@ -51,13 +52,14 @@ export default function CartDrawer({ open, onClose }: CartDrawerProps) {
   // successful open.
   function openOrder() {
     if (!canSubmit) return;
-    flow.open(buildOrderMessage({ items, total: cartTotal, name, phone, city, notes }));
+    flow.open(buildOrderMessage({ items, total: cartTotal, name, phone, address, city, notes }));
   }
 
   function finishOrder() {
     clearCart();
     setName("");
     setPhone("");
+    setAddress("");
     setCity("");
     setNotes("");
     flow.reset();
@@ -236,6 +238,18 @@ export default function CartDrawer({ open, onClose }: CartDrawerProps) {
                         onChange={(e) => setPhone(e.target.value)}
                         autoComplete="tel"
                         style={inputStyle}
+                      />
+                    </div>
+                    <div>
+                      <label htmlFor="co-address" style={labelStyle}>Address *</label>
+                      <textarea
+                        id="co-address"
+                        rows={2}
+                        required
+                        value={address}
+                        onChange={(e) => setAddress(e.target.value)}
+                        autoComplete="street-address"
+                        style={{ ...inputStyle, resize: "vertical" }}
                       />
                     </div>
                     <div>

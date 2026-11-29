@@ -4,8 +4,6 @@ import CollaborationCarousel from "../components/CollaborationCarousel";
 import AlternatingFeature from "../components/AlternatingFeature";
 import InstagramBanner from "../components/InstagramBanner";
 import Bilingual from "../components/Bilingual";
-import ElementGrid from "../components/ElementGrid";
-import { elements } from "../lib/data";
 
 const COLLABORATION_STORY = [
   "We’re delighted to have collaborated with Carbide India to bring a little piece of Nashik to their international guests from Taiwan.",
@@ -18,7 +16,7 @@ const COLLABORATION_STORY = [
 export const metadata = pageMetadata({
   title: "Our Craft: Authentic Kumbh Mela Souvenirs Sourced in Nashik | Kumbhkala",
   description:
-    "See how Kumbhkala's Kumbh 2027 souvenirs are made: Godavari Jal from the Nashik ghats, kalawa tied at Trimbakeshwar, laser-engraved magnets and tote bags printed in Nashik.",
+    "See how Kumbhkala's Kumbh 2027 souvenirs are made: rooted in Nashik's artisans and rituals, printed locally, and built from wood, metal and premium materials to last.",
   path: "/our-craft",
   image: "/our-craft/collaboration-1.jpg",
 });
@@ -74,8 +72,6 @@ export default function OurCraftPage() {
         </FadeIn>
       </div>
 
-      <ElementGrid elements={elements} />
-
       <section
         style={{
           background: "var(--color-pink)",
@@ -104,9 +100,9 @@ export default function OurCraftPage() {
         imageAlt="Printing press at work in Nashik"
       />
       <AlternatingFeature
-        title="Sourced with Intention"
-        titleHi="श्रद्धा से चुना गया"
-        body="Godavari Jal is drawn from the Godavari Ghats, Kalawa thread is tied at Trimbakeshwar Temple, and each diya is lit at Ramkund, and every element travels the same path as the pilgrims who carry it home."
+        title="Rooted in Nashik"
+        titleHi="नाशिक में रचा-बसा"
+        body="Every element we choose is pulled from Nashik itself, its artisans, its rituals, its everyday materials, so what reaches you carries the place, not just its name."
         imageLabel="[Photo: Godavari Ghats / Trimbakeshwar Temple / Ramkund sourcing]"
         imageSrc="/our-craft/godavari-jal-sourcing.png"
         imageAlt="Godavari Jal being sourced at the Godavari ghats"
@@ -115,7 +111,7 @@ export default function OurCraftPage() {
       <AlternatingFeature
         title="Made to Keep"
         titleHi="सहेजने के लिए बना"
-        body="We build with materials meant to last (canvas, metal, and glass rather than plastic and foil) because a souvenir worth keeping shouldn't be disposable."
+        body="We use wood, metal, and other premium materials, so the memories inside last with you forever."
         imageLabel="[Photo: durable materials: canvas, metal, glass detail]"
         imageSrc="/our-craft/fridge-magnet-carving.png"
         imageAlt="Fridge magnet being carved"
