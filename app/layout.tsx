@@ -6,6 +6,7 @@ import { NavBrandProvider } from "./components/NavBrandVisibility";
 import { CartProvider } from "./components/CartContext";
 import { SITE_URL, pageMetadata } from "./lib/seo";
 import InstagramPopup from "./components/InstagramPopup";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const playfairDisplay = Playfair_Display({
@@ -61,6 +62,7 @@ export default function RootLayout({
             <InstagramPopup />
           </CartProvider>
         </NavBrandProvider>
+        <Analytics />
       </body>
     </html>
   );
