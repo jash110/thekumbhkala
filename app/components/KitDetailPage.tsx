@@ -1,7 +1,7 @@
 import ComingSoonBadge from "./ComingSoonBadge";
 import Image from "next/image";
 import FadeIn from "./FadeIn";
-import KitImageToggle, { PORTRAIT_IMAGES } from "./KitImageToggle";
+import KitImageToggle from "./KitImageToggle";
 import PlaceholderImage from "./PlaceholderImage";
 import ProductShowcase from "./ProductShowcase";
 import KitPurchasePanel from "./KitPurchasePanel";
@@ -27,7 +27,7 @@ export default function KitDetailPage({ slug }: { slug: "sangam" | "trimbak" }) 
   return (
     <div className="kit-page">
       <section className="kit-top-section">
-        <div className="kit-top-image-col">
+        <div className={`kit-top-image-col${isTrimbak ? "" : " kit-top-image-col--wide"}`}>
           <FadeIn className="kit-top-image-fade">
             {isTrimbak ? (
               <PlaceholderImage
@@ -36,7 +36,7 @@ export default function KitDetailPage({ slug }: { slug: "sangam" | "trimbak" }) 
                 rounded={false}
               />
             ) : (
-              <KitImageToggle sizes="(min-width: 768px) 50vw, 100vw" priority images={PORTRAIT_IMAGES} />
+              <KitImageToggle sizes="(min-width: 768px) 50vw, 100vw" priority />
             )}
           </FadeIn>
           {kit.comingSoon && <ComingSoonBadge />}
@@ -138,6 +138,10 @@ export default function KitDetailPage({ slug }: { slug: "sangam" | "trimbak" }) 
         .kit-top-image-fade {
           height: 100%;
         }
+        /* Sangam photos are 16:9 landscape: full image on mobile, gentle 4:3 crop on desktop */
+        .kit-top-image-col--wide {
+          aspect-ratio: 16 / 9;
+        }
         .kit-top-caption {
           font-size: 0.95rem;
           color: var(--color-muted);
@@ -163,6 +167,10 @@ export default function KitDetailPage({ slug }: { slug: "sangam" | "trimbak" }) 
             width: 50%;
             flex-shrink: 0;
             aspect-ratio: unset;
+          }
+          .kit-top-image-col--wide {
+            aspect-ratio: 4 / 3;
+            align-self: center;
           }
           .kit-top-caption {
             position: absolute;
